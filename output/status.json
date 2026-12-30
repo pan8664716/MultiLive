@@ -1,27 +1,27 @@
 {
-  "elapsed_sec": 83.7,
+  "elapsed_sec": 99.9,
   "merge": {
-    "added": 6670,
-    "refreshed": 3643,
+    "added": 7836,
+    "refreshed": 2798,
     "deduped": 0,
-    "kept_stale": 15174,
-    "dropped_stale": 3224,
-    "dropped_cap": 2883
+    "kept_stale": 15452,
+    "dropped_stale": 4274,
+    "dropped_cap": 2963
   },
   "platform_rooms": {
     "4gtv": 56,
-    "bilibili": 1158,
-    "douyin": 2895,
+    "bilibili": 1343,
+    "douyin": 3075,
     "douyu": 1200,
-    "huya": 1190,
-    "kuaishou": 2191,
+    "huya": 1194,
+    "kuaishou": 2129,
     "migu": 127,
-    "tiktok": 201,
-    "twitch": 1106,
-    "yy": 445
+    "tiktok": 228,
+    "twitch": 1143,
+    "yy": 791
   },
   "sources_file": "/home/runner/work/MultiLive/MultiLive/sources.txt",
-  "time": "2026-12-30 04:21:06",
-  "total": 25487,
+  "time": "2026-12-30 12:19:51",
+  "total": 26086,
   "version": "3.0.0"
 }
